@@ -1,0 +1,13 @@
+[package]
+name = "lens"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+streaming-iterator = "0.1.9"
+tree-sitter = "0.27.2"
+tree-sitter-typescript = "0.23.2"
+syntect = "5.3.0"
+anyhow = "1.0.105"
+two-face = "0.5.2"
